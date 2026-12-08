@@ -1,1 +1,0 @@
-{"config": "Tien ranked 6 +prefix +comp [C2 own_img]", "gate": {"ai2d": {"n": 40, "flips": 0, "max_dp": 0.0}, "pope": {"n": 40, "flips": 0, "max_dp": 0.0}}, "rows": {"cal_ai2d": 64, "cal_pope": 64, "test_ai2d": 1884, "test_pope": 7756}}
